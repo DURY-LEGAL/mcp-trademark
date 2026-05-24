@@ -1,0 +1,31 @@
+{
+  "name": "@dury-legal/mcp-trademark",
+  "version": "0.1.0",
+  "description": "DURY LEGAL MCP Trademark/US Trademark service keywords",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"no tests yet\" && exit 0"
+  },
+  "keywords": [
+    "trademark",
+    "eu trademark",
+    "us trademark",
+    "wipo",
+    "euipo",
+    "trademark application",
+    "trademark registration",
+    "brand protection",
+    "intellectual property",
+    "trademark monitoring",
+    "trademark conflict",
+    "mcp",
+    "model context protocol",
+    "markenrechtskanzlei",
+    "markenanmeldung",
+    "markenschutz",
+    "marken\u00fcberwachung"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}
