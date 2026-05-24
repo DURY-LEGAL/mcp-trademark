@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dury-legal-mcp-trademark"
+version = "0.1.0"
+description = "DURY LEGAL MCP Trademark Service"
+requires-python = ">=3.10"
+license = "UNLICENSED"
+keywords = [
+    "trademark", "eu trademark", "us trademark", "wipo", "euipo",
+    "trademark application", "trademark registration",
+    "brand protection", "intellectual property", "trademark monitoring",
+    "trademark conflict", "trademark clearance", "trademark search",
+    "mcp", "model context protocol",
+    "markenrechtskanzlei", "markenanmeldung", "markenschutz",
+]
